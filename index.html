@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Honest Goods — a note from the shop</title>
+<meta name="description" content="A note from the shop on what we will and won't resell. We're not selling these. Here's why.">
+<meta property="og:title" content="Honest Goods">
+<meta property="og:description" content="We're not selling these. Here's why.">
+<meta property="og:image" content="/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700;9..144,900&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg0:#f4f1ea; --bg1:#fbfaf7; --bg2:#ffffff;
+  --ink0:#1a1a1a; --ink1:#3b3a39; --ink-mute:#7c7b78;
+  --line:#d3d1cb; --line-strong:#b3b1ac;
+  --accent:#b8341f; --accent-soft:#dca599;
+  --display:'Fraunces', 'GT Sectra', Georgia, serif;
+  --body:'Inter', 'Söhne', system-ui, sans-serif;
+  --mono:'JetBrains Mono', ui-monospace, monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg0);color:var(--ink0);font-family:var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{
+  background:
+    radial-gradient(1200px 600px at 20% -10%, #fbfaf7 0%, transparent 60%),
+    radial-gradient(900px 500px at 110% 0%, #efeae0 0%, transparent 55%),
+    var(--bg0);
+}
+body::before{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:0;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence baseFrequency='.85' numOctaves='2'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='.45'/></svg>");
+  opacity:.05; mix-blend-mode:multiply;
+}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 max(24px, env(safe-area-inset-left));position:relative;z-index:1}
+
+nav{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:22px max(24px, env(safe-area-inset-left));
+  font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-mute);
+  position:relative;z-index:2;
+}
+nav .mark{font-family:var(--display);font-style:italic;font-size:18px;text-transform:none;letter-spacing:-.01em;color:var(--ink0);}
+nav .mark em{color:var(--accent);font-style:italic;}
+nav .links a{margin-left:24px;text-decoration:none;color:var(--ink-mute);transition:color .2s}
+nav .links a:hover{color:var(--accent)}
+@media (max-width:560px){nav .links a:nth-child(2){display:none}}
+
+.hero{padding:60px 0 80px;position:relative}
+.kicker{
+  font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--ink-mute);margin-bottom:28px;
+}
+.kicker::before{content:"";display:inline-block;width:32px;height:1px;background:var(--accent);vertical-align:middle;margin-right:14px;transform:translateY(-3px)}
+.headline{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(56px, 11vw, 148px);line-height:.92;letter-spacing:-0.025em;
+  color:var(--ink0);max-width:14ch;
+}
+.headline em{font-style:italic;color:var(--accent);font-weight:400}
+.subhead{
+  margin-top:36px;max-width:54ch;
+  font-family:var(--display);font-size:clamp(20px, 2.2vw, 26px);
+  line-height:1.45;color:var(--ink1);font-weight:400;font-style:italic;
+}
+.cta-row{margin-top:44px;display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:14px 22px;min-height:44px;
+  font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+  text-decoration:none;border-radius:0;transition:all .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;border:1px solid var(--accent)}
+.btn-primary:hover{background:#a02a17;border-color:#a02a17}
+.btn-ghost{background:transparent;color:var(--ink0);border:1px solid var(--ink0)}
+.btn-ghost:hover{background:var(--ink0);color:var(--bg0)}
+.btn .arrow{display:inline-block;transition:transform .2s}
+.btn:hover .arrow{transform:translateX(4px)}
+
+.byline{
+  margin-top:64px;display:flex;align-items:center;gap:16px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-mute);
+}
+.byline::before{content:"";flex:1;height:1px;background:var(--line);max-width:200px}
+.byline span{}
+
+.rule{height:1px;background:var(--line);margin:0;border:0}
+
+section.composed{padding:80px 0;position:relative;z-index:1}
+.composed .eyebrow{
+  font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--ink-mute);margin-bottom:20px;display:flex;align-items:center;gap:14px;
+}
+.composed .eyebrow .roman{color:var(--accent);font-style:normal;font-family:var(--display);font-size:14px;letter-spacing:0;font-weight:500}
+.composed h2{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(36px, 5.5vw, 68px);line-height:1;letter-spacing:-0.02em;
+  font-style:italic;max-width:18ch;margin-bottom:28px;
+}
+.composed p{font-family:var(--display);font-size:clamp(18px,1.5vw,22px);line-height:1.55;color:var(--ink1);max-width:62ch;margin-bottom:18px}
+.composed p strong{color:var(--ink0);font-weight:500}
+
+/* drop cap on first manifesto */
+.composed-manifesto.lead p:first-of-type::first-letter{
+  font-family:var(--display);font-size:5.2em;float:left;line-height:.78;
+  padding:10px 14px 0 0;color:var(--accent);font-style:italic;font-weight:400;
+}
+
+/* two-column manifesto */
+.cols{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:48px;align-items:start}
+@media (max-width:760px){.cols{grid-template-columns:1fr;gap:20px}}
+.cols .label{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-mute)}
+.cols .label .roman{display:block;color:var(--accent);font-family:var(--display);font-size:42px;font-style:italic;letter-spacing:0;text-transform:none;margin-bottom:8px;line-height:1}
+
+/* list-grid */
+.list-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:24px}
+.list-grid .item{padding:32px 28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:transparent}
+.list-grid .item .num{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--accent);margin-bottom:14px}
+.list-grid .item .label{font-family:var(--display);font-size:24px;font-style:italic;line-height:1.15;margin-bottom:8px;color:var(--ink0)}
+.list-grid .item .note{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-mute)}
+.list-grid .item.refused .label{color:var(--ink-mute);text-decoration:line-through;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:6px}
+
+/* pull quote */
+.pull-quote{padding:120px 0;text-align:left;border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong);position:relative}
+.pull-quote::before{
+  content:"";position:absolute;left:0;top:-1px;width:80px;height:3px;background:var(--accent)
+}
+.pull-quote .mark-q{font-family:var(--display);font-size:120px;line-height:0;color:var(--accent-soft);position:absolute;left:0;top:50%}
+@media (max-width:640px){.pull-quote .mark-q{display:none}}
+.pull-quote blockquote{
+  font-family:var(--display);font-weight:400;font-style:italic;
+  font-size:clamp(34px, 5.5vw, 62px);line-height:1.05;letter-spacing:-0.018em;
+  max-width:22ch;color:var(--ink0);margin:0;
+}
+.pull-quote blockquote em{color:var(--accent)}
+.pull-quote cite{display:block;margin-top:28px;font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-mute);font-style:normal}
+
+/* options grid */
+.options{display:grid;grid-template-columns:repeat(auto-fit, minmax(220px,1fr));gap:0;margin-top:24px;border-top:1px solid var(--line)}
+.options .opt{padding:36px 28px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);transition:background .2s}
+.options .opt:last-child{border-right:1px solid var(--line)}
+.options .opt:hover{background:rgba(184,52,31,.04)}
+.options .opt .num{font-family:var(--display);font-size:40px;font-style:italic;color:var(--accent-soft);line-height:1;margin-bottom:18px}
+.options .opt h3{font-family:var(--display);font-size:22px;font-weight:500;font-style:italic;margin-bottom:8px;color:var(--ink0)}
+.options .opt p{font-family:var(--body);font-size:14px;line-height:1.55;color:var(--ink1);margin:0}
+
+/* cta band */
+.cta-band{padding:120px 0;text-align:center;background:var(--ink0);color:var(--bg0);margin-top:60px;position:relative}
+.cta-band .eyebrow{color:var(--accent-soft);justify-content:center}
+.cta-band .eyebrow .roman{color:var(--accent-soft)}
+.cta-band h2{color:var(--bg0);margin:0 auto 22px;max-width:24ch;font-style:italic}
+.cta-band p{color:#cfc8b8;margin:0 auto;max-width:46ch}
+.cta-band .btn-primary{margin-top:36px;background:var(--accent);border-color:var(--accent)}
+
+/* footer */
+footer{padding:60px 0 100px;color:var(--ink-mute);font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+footer a{color:var(--ink-mute);text-decoration:none}
+footer a:hover{color:var(--accent)}
+footer .sig{font-family:var(--display);font-style:italic;font-size:14px;text-transform:none;letter-spacing:0;color:var(--ink1)}
+
+/* tiny details */
+.dashrule{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-mute);margin:80px 0 24px}
+.dashrule::before{content:"";width:60px;height:1px;background:var(--accent)}
+.dashrule::after{content:"";flex:1;height:1px;background:var(--line)}
+
+@media (prefers-reduced-motion: reduce){
+  *{transition:none !important}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="mark">honest <em>goods</em></div>
+  <div class="links">
+    <a href="#manifesto">read it</a>
+    <a href="#keeping">keeping</a>
+    <a href="#talk">reply</a>
+  </div>
+</nav>
+
+<header class="hero wrap">
+  <div class="kicker">A note from the shop</div>
+  <h1 class="headline">we're <em>not</em><br>selling these.</h1>
+  <p class="subhead">A pile of unopened packages turned up on the counter. I steamed them. Looked inside. Some of it I'd put my name on. Some of it I won't.</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="#manifesto">Read the whole thing <span class="arrow">→</span></a>
+    <a class="btn btn-ghost" href="#keeping">What we are keeping</a>
+  </div>
+  <div class="byline">
+    <span>Written by the shop · one sitting · 2026</span>
+  </div>
+</header>
+
+<hr class="rule">
+
+<section class="composed composed-manifesto lead wrap" id="manifesto">
+  <div class="cols">
+    <div class="label"><span class="roman">i.</span>what happened</div>
+    <div>
+      <p>I had a stack of Target packs sitting around with no clear purpose. Not mine, not asked for, not sure where they came from. So I did the thing you do — I put them in the steamer, peeled them open at the seam, and looked.</p>
+      <p>Some of what's inside is fine. A few small things about health. Honestly labeled. The kind of stuff I'd hand a friend without a disclaimer. The rest is bags and bubbles and filler and a couple of items I won't say out loud because I haven't verified the claims on the box.</p>
+      <p>The instinct, on a normal day, is to list it. Move it. Recover the cost. That's how a resale shop is supposed to work.</p>
+      <p>I'm not going to do that.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section class="composed composed-narrative wrap">
+  <div class="cols">
+    <div class="label"><span class="roman">ii.</span>the line</div>
+    <div>
+      <p>The line, for me, is simple and a little embarrassing to say out loud: <strong>I have to be able to vouch for it.</strong></p>
+      <p>If I can read the label and stand behind every claim on it, it can go up. If a thing is sealed in a generic bag with no source, no batch, no story — it doesn't matter how easy the listing would be. It's not going up.</p>
+      <p>Especially for anything that touches a body. Health stuff with vague promises. Supplements with bold first-page claims and small-print exits. I've bought my share of those, and I felt lied to every time. I'm not going to be the next link in that chain.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section class="composed wrap" id="keeping">
+  <div class="eyebrow"><span class="roman">iii.</span>what we're keeping</div>
+  <h2>The honest pile.</h2>
+  <p>The short list. Things I'd put my name on, even with the receipt missing.</p>
+  <div class="list-grid">
+    <div class="item">
+      <div class="num">01 / Kept</div>
+      <div class="label">Plain-label health items</div>
+      <div class="note">about health · honestly labeled</div>
+    </div>
+    <div class="item">
+      <div class="num">02 / Kept</div>
+      <div class="label">Anything I can source</div>
+      <div class="note">ours to vouch for</div>
+    </div>
+    <div class="item">
+      <div class="num">03 / Kept</div>
+      <div class="label">Sealed, dated, traceable</div>
+      <div class="note">batch &amp; origin readable</div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section class="composed wrap">
+  <div class="eyebrow"><span class="roman">iv.</span>what we're not</div>
+  <h2>The pile that's leaving.</h2>
+  <p>Not ours, not vouched for, not for sale. They go to the donation bin, the recycle stream, or back to where they came from — but not onto the listings.</p>
+  <div class="list-grid">
+    <div class="item refused">
+      <div class="num">— Refused</div>
+      <div class="label">the bags</div>
+      <div class="note">not ours · not selling</div>
+    </div>
+    <div class="item refused">
+      <div class="num">— Refused</div>
+      <div class="label">the bubbles</div>
+      <div class="note">not ours · not selling</div>
+    </div>
+    <div class="item refused">
+      <div class="num">— Refused</div>
+      <div class="label">anything with a claim I can't verify</div>
+      <div class="note">no source · no batch · no</div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="pull-quote">
+    <span class="mark-q">“</span>
+    <blockquote>I don't want to <em>sell something</em> that's evil.</blockquote>
+    <cite>v. — the whole rule</cite>
+  </div>
+</section>
+
+<section class="composed wrap" id="what-now">
+  <div class="cols">
+    <div class="label"><span class="roman">vi.</span>so — what now</div>
+    <div>
+      <p>The harder question, which I don't have an answer to yet: what do you actually do with a pile of unwanted, unverifiable, possibly-fine, possibly-not stuff that someone, somewhere, paid retail for?</p>
+      <p>The lazy answers — trash it, ghost it, quietly mark it down — don't sit right either. Throwing it out isn't ethics, it's just a different kind of waste.</p>
+      <p>Here's what I'm weighing.</p>
+    </div>
+  </div>
+
+  <div class="options">
+    <div class="opt">
+      <div class="num">i</div>
+      <h3>Donate the safe ones</h3>
+      <p>Anything still sealed and clearly labeled goes to a shelter or mutual aid drop. Free, no listing, no markup.</p>
+    </div>
+    <div class="opt">
+      <div class="num">ii</div>
+      <h3>Return the rest</h3>
+      <p>If there's a receipt or a sender, send them back. Make it someone else's decision.</p>
+    </div>
+    <div class="opt">
+      <div class="num">iii</div>
+      <h3>Recycle the packaging</h3>
+      <p>Bags and bubbles into the soft-plastic stream. Cardboard flattened. The rest, by the rules of the city.</p>
+    </div>
+    <div class="opt">
+      <div class="num">iv</div>
+      <h3>Destroy what's not safe</h3>
+      <p>Anything with an unverifiable health claim doesn't get a second life on another shelf. Better that the chain stops here.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" id="talk">
+  <div class="wrap">
+    <div class="eyebrow"><span class="roman">vii.</span>your turn</div>
+    <h2>Tell me what you'd do.</h2>
+    <p>If you've been on this side of the table — a pile of stuff you can't, in good conscience, resell — I want to hear how you handled it.</p>
+    <a class="btn btn-primary" href="https://jellyjelly.com/watch/01KS9CW6Q21HQZA4TFDZ8NQ270">Reply on the clip <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<footer class="wrap">
+  <div class="row">
+    <div class="sig">Written by the shop, in one sitting.</div>
+    <div>© Honest Goods · 2026</div>
+  </div>
+</footer>
+
+<a href="https://jelly-claw.com" target="_blank" rel="noopener" style="position:fixed;bottom:14px;right:14px;display:inline-flex;align-items:center;gap:6px;padding:6px 12px 6px 8px;background:rgba(19,19,19,.8);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.08);border-radius:999px;color:#cfc8b8;font:11px/1 'Inter',sans-serif;letter-spacing:.16em;text-decoration:none;text-transform:uppercase;z-index:9999">
+  <img src="/favicon.svg" width="20" height="20" alt=""><span>genie</span>
+</a>
+
+</body>
+</html>
